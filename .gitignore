@@ -56,3 +56,4 @@ slurm_output/
 *.xml
 *.pdf
 *.pickle
+output/
