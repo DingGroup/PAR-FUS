@@ -1,0 +1,200 @@
+* This CHARMM .top file describes a Go model of ZnF
+*
+
+read rtf card
+* Topology for Go model of ZnF
+*
+   20   1
+MASS 1   G1       157.000000
+MASS 2   G2       71.000000
+MASS 3   G3       57.000000
+MASS 4   G4       114.000000
+MASS 5   G5       186.000000
+MASS 6   G6       128.000000
+MASS 7   G7       103.000000
+MASS 8   G8       97.000000
+MASS 9   G9       114.000000
+MASS 10  G10      97.000000
+MASS 11  G11      101.000000
+MASS 12  G12      103.000000
+MASS 13  G13      128.000000
+MASS 14  G14      114.000000
+MASS 15  G15      131.000000
+MASS 16  G16      114.000000
+MASS 17  G17      147.000000
+MASS 18  G18      87.000000
+MASS 19  G19      186.000000
+MASS 20  G20      157.000000
+MASS 21  G21      114.000000
+MASS 22  G22      128.000000
+MASS 23  G23      103.000000
+MASS 24  G24      114.000000
+MASS 25  G25      128.000000
+MASS 26  G26      103.000000
+MASS 27  G27      128.000000
+MASS 28  G28      71.000000
+MASS 29  G29      97.000000
+MASS 30  G30      128.000000
+MASS 31  G31      97.000000
+
+DECL +CA
+
+AUTOGENERATE ANGLES DIHEDRAL
+
+RESI G1         0.0
+GROU
+Atom  CA  G1       0.0
+Bond CA +CA
+
+RESI G2         0.0
+GROU
+Atom  CA  G2       0.0
+Bond CA +CA
+
+RESI G3         0.0
+GROU
+Atom  CA  G3       0.0
+Bond CA +CA
+
+RESI G4         0.0
+GROU
+Atom  CA  G4       0.0
+Bond CA +CA
+
+RESI G5         0.0
+GROU
+Atom  CA  G5       0.0
+Bond CA +CA
+
+RESI G6         0.0
+GROU
+Atom  CA  G6       0.0
+Bond CA +CA
+
+RESI G7         0.0
+GROU
+Atom  CA  G7       0.0
+Bond CA +CA
+
+RESI G8         0.0
+GROU
+Atom  CA  G8       0.0
+Bond CA +CA
+
+RESI G9         0.0
+GROU
+Atom  CA  G9       0.0
+Bond CA +CA
+
+RESI G10        0.0
+GROU
+Atom  CA  G10      0.0
+Bond CA +CA
+
+RESI G11        0.0
+GROU
+Atom  CA  G11      0.0
+Bond CA +CA
+
+RESI G12        0.0
+GROU
+Atom  CA  G12      0.0
+Bond CA +CA
+
+RESI G13        0.0
+GROU
+Atom  CA  G13      0.0
+Bond CA +CA
+
+RESI G14        0.0
+GROU
+Atom  CA  G14      0.0
+Bond CA +CA
+
+RESI G15        0.0
+GROU
+Atom  CA  G15      0.0
+Bond CA +CA
+
+RESI G16        0.0
+GROU
+Atom  CA  G16      0.0
+Bond CA +CA
+
+RESI G17        0.0
+GROU
+Atom  CA  G17      0.0
+Bond CA +CA
+
+RESI G18        0.0
+GROU
+Atom  CA  G18      0.0
+Bond CA +CA
+
+RESI G19        0.0
+GROU
+Atom  CA  G19      0.0
+Bond CA +CA
+
+RESI G20        0.0
+GROU
+Atom  CA  G20      0.0
+Bond CA +CA
+
+RESI G21        0.0
+GROU
+Atom  CA  G21      0.0
+Bond CA +CA
+
+RESI G22        0.0
+GROU
+Atom  CA  G22      0.0
+Bond CA +CA
+
+RESI G23        0.0
+GROU
+Atom  CA  G23      0.0
+Bond CA +CA
+
+RESI G24        0.0
+GROU
+Atom  CA  G24      0.0
+Bond CA +CA
+
+RESI G25        0.0
+GROU
+Atom  CA  G25      0.0
+Bond CA +CA
+
+RESI G26        0.0
+GROU
+Atom  CA  G26      0.0
+Bond CA +CA
+
+RESI G27        0.0
+GROU
+Atom  CA  G27      0.0
+Bond CA +CA
+
+RESI G28        0.0
+GROU
+Atom  CA  G28      0.0
+Bond CA +CA
+
+RESI G29        0.0
+GROU
+Atom  CA  G29      0.0
+Bond CA +CA
+
+RESI G30        0.0
+GROU
+Atom  CA  G30      0.0
+Bond CA +CA
+
+RESI G31        0.0
+GROU
+Atom  CA  G31      0.0
+Bond CA +CA
+
+END
+
