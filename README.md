@@ -31,7 +31,7 @@ two quantitative questions:
   connected by harmonic bonds.
 - **Nonbonded interactions:** the **HPS (hydrophobicity scale) model** —
   a modified Lennard-Jones potential scaled by per-residue hydrophobicity
-  (λ), plus Debye–Hückel electrostatics (screening κ = 1.47 nm⁻¹, ε = 80).
+  (λ), plus Debye–Hückel electrostatics.
 - **Folded domains:** the RRM (residues 284–367) and zinc finger / ZnF
   (residues 421–451) are held near their AlphaFold structures with
   **structure-based Gō potentials** (bonds, angles, native contacts).
@@ -49,7 +49,6 @@ SLURM job arrays.
 PAR-FUS/
 ├── data/                  # Model inputs and force-field parameters
 │   ├── seq.toml           # Sequences: FUS + domains (PrLD, RGG3PY, ZnF, CTRR)
-│   │                      #   and variants (R2A, R2K, Ymut, PrLDmut)
 │   ├── residues.csv       # Per-residue properties and multiple λ scales
 │   ├── params_hps_M1.csv  # HPS force-field parameters used in this work (incl. PAR)
 │   ├── FUS_AlphaFold.pdb  # Reference full-length structure
